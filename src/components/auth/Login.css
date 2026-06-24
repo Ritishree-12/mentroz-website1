@@ -1,0 +1,236 @@
+/* General styles */
+.maindiv {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    /* min-width: 100vw; */
+    /* background-color: rgb(245, 245, 245); */
+    padding: 20px;
+}
+
+.signin-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+    width: 65%;
+    height: 480px;
+    box-shadow: 2px 3px 10px gray;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.left-div {
+    display:flex ;
+    justify-content: left;
+    align-items: center;
+    
+    border-radius: 15px;
+    background-color: rgb(75, 75, 234);
+}
+
+.background-img {
+    width: 100%;
+    height: auto;
+}
+
+.right-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    padding: 20px;
+}
+
+.otp-form {
+    display: flex;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    overflow: hidden;
+}
+
+.otp-form span {
+    background-color: #e0e0e0;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.otp-form input {
+    border: none;
+    padding: 10px;
+    width: 100%;
+}
+
+.welcometag {
+    font-size: 28px;
+    font-weight: bold;
+    display: flex;
+    gap: 10px;
+}
+
+.tag1 { color: rgb(22, 26, 66); }
+.tag2 { color: rgb(67, 82, 213); }
+
+.submit-otp, .verify-button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btm-active {
+    background-color: rgb(67, 82, 213);
+    color: white;
+}
+
+.btm-active:hover {
+    background-color: rgb(51, 63, 174);
+}
+
+.btm-inactive {
+    background-color: #e0e0e0;
+    /* color: #fff; */
+    cursor: auto;
+}
+
+.error-message {
+    color: red;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+  
+  .signin-img {
+    position: absolute;
+   
+    width: 40%; /* Adjust size as needed */
+    max-width: 300px; /* Prevents it from getting too big */
+  }
+  
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .signin-container {
+        flex-direction: column;
+        width: 90%;
+        padding: 15px;
+    }
+    .left-div {
+        width: 100%;
+        display: none; /* Hide image on smaller screens */
+    }
+    .right-div {
+        width: 100%;
+        padding: 10px;
+    }
+    .verify-form {
+        max-width: 90%;
+        padding: 15px;
+    }
+
+    .verify-form input {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .verify-button {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
+.verify-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin: auto;
+}
+
+.verify-form .edit {
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.verify-form .edit a {
+    color: #007BFF;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.verify-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    text-align: center;
+    outline: none;
+    transition: 0.3s;
+}
+
+.verify-form input:focus {
+    border-color: #007BFF;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+.error-message {
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+    text-align: center;
+}
+
+.verify-button {
+    width: 100%;
+    padding: 12px;
+    background: #007BFF;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.verify-button:hover {
+    background: #0056b3;
+}
+
+
+
+@media (max-width: 480px) {
+    .verify-form {
+        max-width: 100%;
+        padding: 10px;
+    }
+
+    .verify-form input {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .verify-button {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .edit {
+        font-size: 12px;
+    }
+}
+

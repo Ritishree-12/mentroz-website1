@@ -1,0 +1,449 @@
+.box{
+    border: 1px solid rgb(189, 188, 188);
+    box-shadow: 1px 1px 12px rgb(150, 149, 149);
+    padding: 20px;
+    background-color: rgb(235, 240, 253);
+    width: 420px;
+    border-radius: 10px;
+}
+.heading{
+    font-size: 29px;
+    font-weight: bold;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.container{
+    height: 100vh;
+    overflow-y: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.subscriptionpage{
+   width: 700px;
+}
+.card-container{
+    display: flex;
+    flex-direction: row;
+    
+}
+.paymentcard{
+    width: 350px;
+    border: 1px solid rgb(218, 217, 217);
+    border-radius: 13px;
+    box-shadow: 4px 4px 10px rgb(205, 205, 205);
+    padding: 9px;
+    background: linear-gradient(35deg, #7378fd, #4c74a2);
+    color: white;
+
+}
+.card-head{
+    font-size: 37px;
+    font-weight: bold;
+    font-family:Arial, Helvetica, sans-serif;
+    top: 0;
+    margin-top: -5px;
+    
+}
+.head-part{
+   height: 40px;
+    display: flex;
+    flex-direction: row;
+    align-items:start;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 10px;
+    
+}
+
+.radio{
+    
+    width: 80%;
+}
+.price{
+    font-size: 20px;
+    font-weight: bold;
+    font-family:Arial, Helvetica, sans-serif;
+}
+ /*subscription-table*/
+ .subscription-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.subscription-table {
+  width: 55%;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  grid-gap: 2px;
+  position: relative;
+  height: 350px;
+  gap: 40px;
+
+}
+ 
+  .packages {
+    width: 47%;
+    box-shadow: 3px 0px 10px gray;
+    border-radius: 15px;
+    position: absolute;
+    z-index: 4;
+  }
+ 
+  .free {
+    width: 30%;
+    position: absolute;
+    box-shadow: 3px 0px 10px gray;
+    border-radius: 15px;
+    z-index: 3;
+    left: 47%;
+  }
+ 
+  .paid {
+    width: 23%;
+    position: absolute;
+    box-shadow: 3px 0px 10px gray;
+    border-radius: 15px;
+    z-index: 2;
+    left: 77%;
+  }
+ 
+  .subc-head {
+    display: flex;
+    flex-direction: column;
+    height: 90px;
+    background-color: #4c54ae;
+    border-radius: 15px;
+    text-align: center;
+    justify-content: center;
+    color: white;
+    font-size: 37px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+  }
+ 
+  .headpart1 {
+    font-size: 24px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700;
+  }
+ 
+  .headpart2 {
+    font-family: Courier New, Courier, monospace;
+    font-size: 17px;
+    font-weight: 300;
+  }
+ 
+  .headpart2 div {
+    font-family: Courier New, Courier, monospace;
+    font-size: 13px;
+    font-weight: 300;
+  }
+ 
+  .paid-title {
+    font-size: 24px;
+  }
+ 
+  .table-line {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(4, 17, 159);
+    height: 20px;
+    border-bottom: 1px solid rgb(161, 159, 159);
+  }
+ 
+  .package-line {
+    font-size: 15px;
+    color: #333;
+  }
+ 
+  .table-line:nth-child(odd) {
+    background-color: rgb(240, 240, 240);
+  }
+ 
+  .small-box::before {
+    content: "";
+    height: 22px;
+    width: 12px;
+    background-color: #8288ca;
+    left: -13px;
+    position: absolute;
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+  }
+ 
+  .btn-line {
+    height: 33px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #8288ca;
+    border-bottom-right-radius: 15px;
+    border-bottom-left-radius: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+  }
+ 
+  .packages a,
+  .free a,
+  .paid a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+  }
+ 
+  /* Responsive Design */
+  @media (max-width: 1200px) {
+    .subscription-table {
+      width: 85%;
+    }
+ 
+    .subc-head {
+      font-size: 22px;
+    }
+ 
+    .packages {
+      width: 50%;
+ 
+    }
+ 
+    .table-line {
+      height: 50px;
+    }
+ 
+    .table-line img {
+      width: 21px;
+      height: 21px;
+    }
+ 
+    .free {
+      width: 30%;
+ 
+    }
+ 
+    .paid {
+      width: 20%;
+ 
+    }
+ 
+    .headpart1 {
+      font-size: 23px;
+    }
+ 
+    .headpart2 {
+      font-size: 20px;
+    }
+ 
+    .table-line {
+      font-size: 16px;
+    }
+ 
+    .packages a,
+    .free a,
+    .paid a {
+ 
+      text-decoration: none;
+      color: white;
+      font-size: 18px;
+    }
+  }
+ 
+  @media (max-width: 1024px) {
+    .subscription-table {
+      width: 75%;
+      height: auto;
+      flex-direction: row;
+      align-items: center;
+    }
+ 
+    .packages {
+      width: 50%;
+      position: static;
+      margin-bottom: 20px;
+    }
+ 
+    .free {
+      width: 30%;
+      position: static;
+      margin-bottom: 20px;
+    }
+ 
+    .paid {
+      width: 20%;
+      position: static;
+      margin-bottom: 20px;
+    }
+  }
+ 
+  @media (max-width: 990px) {
+    .subscription-table {
+      width: 100%;
+    }
+ 
+    .subc-head {
+      font-size: 22px;
+    }
+ 
+    .packages {
+      width: 50%;
+ 
+    }
+ 
+    .table-line {
+      height: 38px;
+    }
+ 
+    .table-line img {
+      width: 21px;
+      height: 21px;
+    }
+ 
+    .free {
+      width: 30%;
+ 
+    }
+ 
+    .paid {
+      width: 20%;
+ 
+    }
+ 
+    .headpart1 {
+      font-size: 19px;
+    }
+ 
+    .headpart2 {
+      font-size: 19px;
+    }
+ 
+    .table-line {
+      font-size: 15px;
+    }
+ 
+    .packages a,
+    .free a,
+    .paid a {
+ 
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+    }
+  }
+ 
+  @media (max-width: 768px) {
+    .subscription-table {
+      width: 100%;
+    }
+ 
+    .subc-head {
+      font-size: 22px;
+    }
+ 
+    .packages {
+      width: 50%;
+ 
+    }
+ 
+    .table-line {
+      height: 35px;
+    }
+ 
+    .table-line img {
+      width: 20px;
+      height: 20px;
+    }
+ 
+    .free {
+      width: 25%;
+ 
+    }
+ 
+    .paid {
+      width: 25%;
+ 
+    }
+ 
+    .headpart1 {
+      font-size: 15px;
+    }
+ 
+    .headpart2 {
+      font-size: 15px;
+    }
+ 
+    .table-line {
+      font-size: 14px;
+    }
+ 
+    .packages a,
+    .free a,
+    .paid a {
+ 
+      text-decoration: none;
+      color: white;
+      font-size: 13px;
+    }
+  }
+ 
+  @media (max-width: 580px) {
+    .subscription-table {
+      width: 110%;
+    }
+ 
+    .subc-head {
+      font-size: 14px;
+    }
+ 
+    .packages {
+      width: 50%;
+ 
+    }
+ 
+    .table-line {
+      height: 35px;
+    }
+ 
+    .table-line img {
+      width: 18px;
+      height: 18px;
+    }
+ 
+    .free {
+      width: 25%;
+ 
+    }
+ 
+    .paid {
+      width: 25%;
+ 
+    }
+ 
+    .headpart1 {
+      font-size: 13px;
+    }
+ 
+    .headpart2 {
+      font-size: 12px;
+    }
+ 
+    .table-line {
+      font-size: 13px;
+    }
+ 
+    .packages a,
+    .free a,
+    .paid a {
+ 
+      text-decoration: none;
+      color: white;
+      font-size: 12px;
+    }
+  }
+
+ 

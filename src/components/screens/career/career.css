@@ -1,0 +1,107 @@
+.career-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.card-container {
+  display: flex;
+  gap: 20px; /* Spacing between cards */
+  flex-wrap: wrap;
+  justify-content: center; /* Center the cards */
+}
+.career-card {
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 30%; 
+  min-width: 250px;
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+}
+
+.career-cards {
+  width: 30%; /* Adjust width based on screen size */
+  min-width: 250px; /* Ensures the card doesn't get too small */
+  max-width: 320px; /* Prevents it from stretching too much */
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.15), 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  background-color: #FFFFFF;
+}
+
+/* Ensure flexibility on smaller screens */
+@media (max-width: 768px) {
+  .career-cards {
+    width: 45%;
+  }
+  .career-card {
+    width: 45%;
+  }
+}
+
+@media (max-width: 480px) {
+  .career-cards {
+    width: 100%;
+  }
+  .career-card {
+    width: 100%;
+  }
+}
+
+
+
+/* Add hover effect for a lifted appearance */
+.career-cards:hover {
+  transform: translateY(-5px);
+  /* z-index: 0; */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2), 0 4px 6px rgba(0, 0, 0, 0.15);
+}
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  width: 300px;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.close-btn {
+  background: gray;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.upgrade-btn {
+  background: #4273d9;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+

@@ -1,33 +1,12 @@
 import React from "react";
-import {
-  Box,
-  Button,
-  Container,
-  Stack,
-  Typography,
-} from "@mui/material";
+import { Box, Button, Container, Typography,Stack } from "@mui/material";
+import ArrowOutwardRoundedIcon from "@mui/icons-material/ArrowOutwardRounded";
 import { keyframes } from "@emotion/react";
-import mainimage from "../../../components/image/Background.png";
 import mainimg from "../../../components/image/Group 1879.png";
-
-const orbFloatOne = keyframes`
-  0%, 100% { transform: translate(0, 0); }
-  50% { transform: translate(-20px, 30px); }
-`;
-
-const orbFloatTwo = keyframes`
-  0%, 100% { transform: translate(0, 0); }
-  50% { transform: translate(25px, -20px); }
-`;
-
-const orbFloatThree = keyframes`
-  0%, 100% { transform: translate(0, 0); }
-  50% { transform: translate(-15px, 15px); }
-`;
 
 const imageFloat = keyframes`
   0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-12px); }
+  50% { transform: translateY(-10px); }
 `;
 
 const revealUp = keyframes`
@@ -40,12 +19,6 @@ const revealRight = keyframes`
   to { opacity: 1; transform: translateX(0); }
 `;
 
-const stats = [
-  { value: "10K+", label: "Students Placed" },
-  { value: "95%", label: "Placement Rate" },
-  { value: "500+", label: "Partner Companies" },
-];
-
 const Hero = () => {
   const scrollToSection = (id) => {
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
@@ -57,90 +30,26 @@ const Hero = () => {
         position: "relative",
         overflow: "hidden",
         background:
-          "linear-gradient(135deg, #05132b 0%, #0a2347 50%, #051d3d 100%)",
+         "linear-gradient(135deg, #0f172a 0%, #173a8f 55%, #2563eb 100%)",
       }}
     >
-      <Box
-        component="img"
-        src={mainimage}
-        alt=""
-        aria-hidden="true"
-        sx={{
-          position: "absolute",
-          inset: 0,
-          width: "100%",
-          height: "100%",
-          objectFit: "cover",
-          opacity: 0.18,
-          mixBlendMode: "luminosity",
-        }}
-      />
+   
 
-      <Box
-        aria-hidden="true"
-        sx={{
-          position: "absolute",
-          inset: 0,
-          background:
-            "radial-gradient(ellipse 80% 60% at 70% 50%, rgba(14, 165, 233, 0.12) 0%, transparent 70%)",
-        }}
-      />
-
-      <Box
-        aria-hidden="true"
-        sx={{
-          position: "absolute",
-          top: -100,
-          right: "5%",
-          width: 400,
-          height: 400,
-          borderRadius: "50%",
-          filter: "blur(80px)",
-          bgcolor: "rgba(14, 165, 233, 0.15)",
-          animation: `${orbFloatOne} 8s ease-in-out infinite`,
-        }}
-      />
-      <Box
-        aria-hidden="true"
-        sx={{
-          position: "absolute",
-          bottom: "10%",
-          left: -80,
-          width: 300,
-          height: 300,
-          borderRadius: "50%",
-          filter: "blur(80px)",
-          bgcolor: "rgba(99, 102, 241, 0.12)",
-          animation: `${orbFloatTwo} 10s ease-in-out infinite`,
-        }}
-      />
-      <Box
-        aria-hidden="true"
-        sx={{
-          position: "absolute",
-          top: "40%",
-          right: "30%",
-          width: 200,
-          height: 200,
-          borderRadius: "50%",
-          filter: "blur(80px)",
-          bgcolor: "rgba(251, 191, 36, 0.08)",
-          animation: `${orbFloatThree} 6s ease-in-out infinite`,
-        }}
-      />
-
-      <Container maxWidth="lg" sx={{ position: "relative", zIndex: 1 }}>
+      <Container
+        maxWidth="xl"
+        sx={{ position: "relative", zIndex: 1, px: { xs: 3, md: 6 } }}
+      >
         <Box
           sx={{
             display: "grid",
-            gridTemplateColumns: { xs: "1fr", md: "1fr 1fr" },
+            gridTemplateColumns: { xs: "1fr", md: "minmax(420px, 1.05fr) minmax(420px, 1fr)" },
             alignItems: "center",
-            gap: { xs: 5, md: 6 },
-            minHeight: { xs: "auto", md: "calc(100vh - 90px)" },
-            py: { xs: 8, md: 10 },
+            gap: { xs: 5, md: 2 },
+            // minHeight: { xs: "auto", md: "calc(100vh - 90px)" },
+            // py: { xs: 8, md: 6 },
           }}
         >
-          <Box sx={{ animation: `${revealUp} 0.6s ease both` }}>
+           <Box sx={{ animation: `${revealUp} 0.6s ease both` }}>
             <Typography
               variant="h1"
               sx={{
@@ -236,7 +145,7 @@ const Hero = () => {
                 borderTop: "1px solid rgba(255,255,255,0.08)",
               }}
             >
-              {stats.map((item) => (
+              {/* {stats.map((item) => (
                 <Box key={item.label}>
                   <Typography
                     sx={{
@@ -260,7 +169,7 @@ const Hero = () => {
                     {item.label}
                   </Typography>
                 </Box>
-              ))}
+              ))} */}
             </Stack>
           </Box>
 
@@ -268,32 +177,26 @@ const Hero = () => {
             sx={{
               position: "relative",
               display: "flex",
-              justifyContent: "center",
-              animation: `${revealRight} 0.8s 0.2s ease both`,
+              justifyContent: { xs: "center", md: "flex-end" },
+              alignItems: "center",
+              minHeight: { xs: 340, sm: 420, md: 620 },
+              animation: `${revealRight} 0.8s 0.15s ease both`,
             }}
           >
             <Box
-              aria-hidden="true"
-              sx={{
-                position: "absolute",
-                inset: -40,
-                borderRadius: "50%",
-                background:
-                  "radial-gradient(ellipse, rgba(14, 165, 233, 0.15) 0%, transparent 70%)",
-              }}
-            />
-            <Box
               component="img"
               src={mainimg}
-              alt="Student career success"
+              alt="Students and learning moments collage"
               sx={{
-                position: "relative",
-                zIndex: 1,
-                width: { xs: "88%", sm: 420, md: 520 },
+                width: { xs: "100%", sm: 460, md: 700, lg: 760 },
                 maxWidth: "100%",
-                height: "auto",
-                filter: "drop-shadow(0 30px 60px rgba(0, 0, 0, 0.5))",
-                animation: `${imageFloat} 5s ease-in-out infinite`,
+                // height: "auto",
+                objectFit: "contain",
+                objectPosition: "right center",
+                display: "block",
+                mr: { xs: 0, md: -6, lg: -10 },
+                filter: "drop-shadow(0 24px 40px rgba(23, 37, 84, 0.12))",
+                animation: `${imageFloat} 5.2s ease-in-out infinite`,
               }}
             />
           </Box>

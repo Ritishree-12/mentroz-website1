@@ -63,6 +63,7 @@ const Footer = () => {
         color: "#fff",
         background:
           "linear-gradient(135deg, #0f172a 0%, #173a8f 55%, #2563eb 100%)",
+          
       }}
     >
       <Container maxWidth="lg" sx={{ py: { xs: 6, md: 8 } }}>
